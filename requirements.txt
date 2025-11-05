@@ -1,0 +1,10 @@
+streamlit
+audiorecorder
+gTTS
+faster-whisper
+ctranslate2
+transformers
+sentence-transformers
+sacrebleu
+pandas
+torch
